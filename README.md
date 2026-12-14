@@ -24,8 +24,8 @@ contained and how to use them effectively. I used it to test both .py files and 
 experimented with how certain graphs would look.
 
 The nyc_housing_data folder contains all 65 .csv files that were used for NYC housing
-data. Other .csv files are contained in this folder.
+data. Alternatively, I have also created a .zip file for download convenience.
 
-All that is necessary to reproduce my results is to download all the files in the repo
-and run eda.py and affordability.py. This should create the terminal outputs and images
-used in the report.
+All that is necessary to reproduce my results is to download all the files in the repo,
+unzip nyc_housing_data.zip into a folder called nyc_housing_data, and run eda.py and 
+affordability.py. This should create the terminal outputs and images used in the report.
