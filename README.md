@@ -26,5 +26,6 @@ experimented with how certain graphs would look.
 The nyc_housing_data folder contains all 65 .csv files that were used for NYC housing
 data. Other .csv files are contained in this folder.
 
-All that is necessary to reproduce my results is to run eda.py and affordability.py.
-This should create the terminal outputs and images used in the report.
+All that is necessary to reproduce my results is to download all the files in the repo
+and run eda.py and affordability.py. This should create the terminal outputs and images
+used in the report.
